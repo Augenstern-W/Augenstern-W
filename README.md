@@ -8,3 +8,6 @@
 <div align="center">
 <sub>—— 刀光剑影皆过客，一行代码寄江湖 ——</sub>
 </div>
+<p align="center">
+  <img src="./github-metrics.svg" alt="江湖履历" width="520">
+</p>
